@@ -216,7 +216,7 @@ function validImage(u) {
   return !p.includes("..") && /^[\p{L}\p{N}_\-. ()\/]+\.(png|jpe?g|jfif|webp|gif|avif|svg|bmp)$/iu.test(p);
 }
 
-/* مصدر الصورة من خانة dish_photo_file (أو fish_photo_file) أولاً وبالصيغة الموجودة فيها:
+/* تحويل قيمة الخانة إلى مسارات/روابط قابلة للتحميل بالصيغة الموجودة فيها:
    رابط https:// (أو http:// أو //) ← كما هو ؛ مسار فيه مجلد (images/x.jpg) ← كما هو ؛
    اسم ملف فقط (x.png) ← يُجرَّب في الجذر ثم داخل images/ */
 function imageCandidates(v) {
@@ -229,10 +229,11 @@ function imageCandidates(v) {
   return (p.includes("/") ? [p] : [p, "images/" + p]).map(encodeURI);
 }
 
-/* يقرأ من dish_photo_file (أو fish_photo_file) أولاً، وإذا كانت فارغة يرجع لـ image */
+/* يقرأ من image أولاً، وإذا كانت خاوية يقرأ من dish_photo_file (أو fish_photo_file) بالصيغة الموجودة فيها */
 function itemImageSrcs(it) {
-  const primary = it.dish_photo_file || it.fish_photo_file || "";
-  return [...new Set([...imageCandidates(primary), ...imageCandidates(it.image)])];
+  const img = String(it.image || "").trim();
+  const dishFile = String(it.dish_photo_file || it.fish_photo_file || "").trim();
+  return [...new Set([...imageCandidates(img), ...imageCandidates(dishFile)])];
 }
 
 function el(tag, cls, text) {
