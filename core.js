@@ -10,12 +10,12 @@ function safeSet(key, v) { try { localStorage.setItem(key, v); } catch { /* igno
 
 function normalize(s) {
   return (s || "").toLowerCase()
-    .normalize("NFD").replace(/[̀-ًͯ-ٰٟـ]/g, "")
+    .normalize("NFD").replace(/[\u0300-\u036f\u064b-\u065f\u0670\u0640]/g, "")
     .replace(/[أإآٱ]/g, "ا").replace(/ى/g, "ي").replace(/ة/g, "ه").trim();
 }
 
 function parseCSV(text) {
-  text = text.replace(/^﻿/, "");
+  text = text.replace(/^\uFEFF/, "");
   const rows = [];
   let row = [], cell = "", inQuotes = false;
   for (let i = 0; i < text.length; i++) {
@@ -60,8 +60,11 @@ function jsonToRecords(data) {
         client_id: shop.client_id || id,
         accent_color: shop.accent_color || "",
         whatsapp: shop.whatsapp || "",
-        price: String(it.price ?? ""), available: String(it.available), image: it.image || "",
-        dish_photo_file: it.dish_photo_file || "", portion_size: it.portion_size || "",
+        price: String(it.price ?? ""),
+        available: String(it.available),
+        image: it.image || "",
+        dish_photo_file: it.dish_photo_file || it.fish_photo_file || "",
+        portion_size: it.portion_size || "",
       };
       langFields("shop_name", shop.shop_name ?? shop.name, rec);
       langFields("tagline", shop.tagline, rec);
@@ -204,11 +207,18 @@ function groupShops(records) {
 }
 
 function validColor(c) { return /^#([0-9a-f]{3}|[0-9a-f]{6})$/i.test(c || ""); }
-function validImage(u) { return /^https:\/\//i.test(u || ""); }
 
-/* مصدر الصورة من أي خانة (image أو dish_photo_file) وبالصيغة الموجودة فيها:
+function validImage(u) {
+  const val = String(u || "").trim();
+  if (!val) return false;
+  if (/^(https?:)?\/\//i.test(val)) return true;
+  const p = val.replace(/\\/g, "/").replace(/^(\.\/)+/, "").replace(/^\/+/, "");
+  return !p.includes("..") && /^[\p{L}\p{N}_\-. ()\/]+\.(png|jpe?g|jfif|webp|gif|avif|svg|bmp)$/iu.test(p);
+}
+
+/* مصدر الصورة من خانة dish_photo_file (أو fish_photo_file) أولاً وبالصيغة الموجودة فيها:
    رابط https:// (أو http:// أو //) ← كما هو ؛ مسار فيه مجلد (images/x.jpg) ← كما هو ؛
-   اسم ملف فقط (x.png) ← يُجرَّب داخل images/ ثم في الجذر */
+   اسم ملف فقط (x.png) ← يُجرَّب في الجذر ثم داخل images/ */
 function imageCandidates(v) {
   v = String(v || "").trim();
   if (!v) return [];
@@ -216,12 +226,15 @@ function imageCandidates(v) {
   if (/^\/\//.test(v)) return ["https:" + v];
   const p = v.replace(/\\/g, "/").replace(/^(\.\/)+/, "").replace(/^\/+/, "");
   if (p.includes("..") || !/^[\p{L}\p{N}_\-. ()\/]+\.(png|jpe?g|jfif|webp|gif|avif|svg|bmp)$/iu.test(p)) return [];
-  return (p.includes("/") ? [p] : ["images/" + p, p]).map(encodeURI);
+  return (p.includes("/") ? [p] : [p, "images/" + p]).map(encodeURI);
 }
-/* كل الاحتمالات بالترتيب: image ثم dish_photo_file (التالية تُجرَّب إذا فشل تحميل السابقة) */
+
+/* يقرأ من dish_photo_file (أو fish_photo_file) أولاً، وإذا كانت فارغة يرجع لـ image */
 function itemImageSrcs(it) {
-  return [...new Set([...imageCandidates(it.image), ...imageCandidates(it.dish_photo_file)])];
+  const primary = it.dish_photo_file || it.fish_photo_file || "";
+  return [...new Set([...imageCandidates(primary), ...imageCandidates(it.image)])];
 }
+
 function el(tag, cls, text) {
   const e = document.createElement(tag);
   if (cls) e.className = cls;
