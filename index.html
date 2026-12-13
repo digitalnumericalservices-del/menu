@@ -23,10 +23,8 @@
     .btn.dark { background:var(--text); color:#fff; }
     .btn.small { padding:8px 14px; font-size:.85rem; border-radius:10px; }
     .btn.ghost { background:transparent; border:1px solid var(--border); color:var(--text); }
-
     section { margin-top:40px; }
     section h2 { font-size:1.3rem; margin-bottom:16px; }
-
     .shops { display:grid; grid-template-columns:repeat(auto-fill,minmax(260px,1fr)); gap:14px; }
     .shop-card { background:var(--card); border-radius:16px; padding:18px; box-shadow:0 2px 10px rgba(0,0,0,.05); border-top:5px solid var(--accent); display:flex; flex-direction:column; gap:6px; }
     .shop-card h3 { font-size:1.1rem; }
@@ -35,13 +33,11 @@
     .shop-card .actions { display:flex; gap:8px; margin-top:auto; }
     .shop-card .btn { flex:1; text-align:center; }
     .shop-card .btn.primary { background:var(--shop-accent,var(--accent)); color:#fff; }
-
     .steps { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:14px; }
     .step { background:var(--card); border-radius:16px; padding:18px; box-shadow:0 2px 10px rgba(0,0,0,.05); }
     .step .n { width:36px; height:36px; border-radius:50%; background:var(--accent); color:#fff; display:flex; align-items:center; justify-content:center; font-weight:700; margin-bottom:10px; }
     .step h3 { margin-bottom:6px; font-size:1rem; }
     .step p { color:var(--muted); font-size:.9rem; line-height:1.6; }
-
     .table-wrap { overflow-x:auto; background:var(--card); border-radius:16px; box-shadow:0 2px 10px rgba(0,0,0,.05); }
     table { width:100%; border-collapse:collapse; font-size:.9rem; }
     th, td { padding:10px 14px; text-align:right; border-bottom:1px solid var(--border); }
@@ -49,7 +45,6 @@
     td:first-child { font-family:ui-monospace,Consolas,monospace; direction:ltr; text-align:left; font-weight:600; }
     td.ex { direction:ltr; text-align:left; color:var(--muted); }
     tr:last-child td { border-bottom:none; }
-
     footer { text-align:center; color:var(--muted); font-size:.85rem; margin-top:48px; }
 
     /* ========== صفحة المنيو ========== */
@@ -61,7 +56,6 @@
     .lang-btn[aria-pressed="true"] { background:#fff; color:var(--accent); font-weight:700; }
     header.menu-head h1 { font-size:1.5rem; margin-bottom:6px; }
     header.menu-head p { font-size:.9rem; opacity:.92; min-height:1.2em; }
-
     .container { max-width:600px; margin:0 auto; padding:16px; }
     .search-box { width:100%; padding:12px 14px; border:1px solid var(--border); border-radius:12px; font-size:1rem; margin-bottom:14px; background:#fff; color:var(--text); }
     .categories { display:flex; gap:8px; overflow-x:auto; padding-bottom:8px; margin-bottom:16px; scrollbar-width:none; }
@@ -91,7 +85,6 @@
     .cart-summary strong { font-size:.95rem; }
     .cart-summary span { font-size:.82rem; opacity:.85; }
     .cart-open-btn { background:var(--accent); color:#fff; border:none; border-radius:11px; padding:10px 16px; font-weight:700; font-size:.9rem; cursor:pointer; white-space:nowrap; }
-
     .cart-backdrop { position:fixed; inset:0; background:rgba(15,23,42,.45); z-index:40; display:flex; align-items:flex-end; justify-content:center; }
     .cart-sheet { background:#fff; color:var(--text); width:100%; max-width:600px; max-height:88vh; overflow-y:auto; border-top-left-radius:22px; border-top-right-radius:22px; padding:20px 16px 28px; box-shadow:0 -8px 30px rgba(0,0,0,.18); }
     .sheet-head { display:flex; justify-content:space-between; align-items:center; margin-bottom:14px; }
@@ -115,24 +108,20 @@
     .table-wrap-box { margin-bottom:12px; }
     .table-label { display:block; font-size:.82rem; color:var(--muted); margin-bottom:6px; font-weight:600; }
     .table-input { width:100%; padding:10px 12px; border:1px solid var(--border); border-radius:12px; font-size:.9rem; color:var(--text); background:#fff; }
-
     .note-wrap { margin-bottom:12px; }
     .note-label { display:block; font-size:.82rem; color:var(--muted); margin-bottom:6px; font-weight:600; }
     .note-input { width:100%; padding:10px 12px; border:1px solid var(--border); border-radius:12px; font-size:.9rem; resize:vertical; min-height:60px; color:var(--text); background:#fff; }
-
     .rating-wrap { margin-bottom:12px; }
     .rating-label { display:block; font-size:.82rem; color:var(--muted); margin-bottom:6px; font-weight:600; }
     .rating-opts { display:flex; gap:6px; flex-wrap:wrap; }
     .rating-btn { border:1px solid var(--border); background:#fff; color:var(--text); border-radius:10px; padding:7px 10px; font-size:.82rem; font-weight:600; cursor:pointer; }
     .rating-btn[aria-pressed="true"] { background:var(--accent); color:#fff; border-color:var(--accent); }
-
     .cart-total { display:flex; justify-content:space-between; align-items:center; font-weight:700; font-size:1.05rem; padding:10px 0 14px; border-top:1px solid var(--border); }
     .wa-actions { display:flex; gap:8px; flex-wrap:wrap; }
     .wa-btn { flex:2; min-width:190px; background:#16a34a; color:#fff; border:none; border-radius:12px; padding:12px 16px; font-weight:700; font-size:.95rem; cursor:pointer; text-align:center; }
     .copy-btn { flex:1; min-width:110px; background:#f1f5f9; color:var(--text); border:1px solid var(--border); border-radius:12px; padding:12px 14px; font-weight:700; font-size:.88rem; cursor:pointer; }
     .clear-btn { background:transparent; color:#b91c1c; border:1px solid #fecaca; border-radius:12px; padding:10px 14px; font-size:.85rem; cursor:pointer; width:100%; margin-top:10px; }
     .wa-hint { font-size:.78rem; color:var(--muted); margin-top:8px; line-height:1.5; }
-
     .state { text-align:center; color:var(--muted); padding:32px 8px; }
     .retry-btn { margin-top:12px; padding:8px 18px; border-radius:10px; border:none; background:var(--accent); color:#fff; cursor:pointer; }
     .skeleton { height:70px; border-radius:14px; background:linear-gradient(90deg,#eef2f6 25%,#f8fafc 50%,#eef2f6 75%); background-size:200% 100%; animation:sh 1.2s infinite; }
@@ -184,7 +173,8 @@
               <tr><td>price</td><td>السعر</td><td class="ex">32</td></tr>
               <tr><td>description</td><td>وصف قصير</td><td class="ex">محضّر يومياً</td></tr>
               <tr><td>available</td><td>متوفر؟ TRUE / FALSE</td><td class="ex">TRUE</td></tr>
-              <tr><td>image (اختياري)</td><td>رابط صورة الصنف يبدأ بـ https</td><td class="ex">https://…</td></tr>
+              <tr><td>image (اختياري)</td><td>رابط صورة الصنف (وإذا كانت الخانة فارغة يُؤخذ تلقائياً من dish_photo_file)</td><td class="ex">https://…</td></tr>
+              <tr><td>dish_photo_file (اختياري)</td><td>اسم ملف الصورة أو مسارها بالصيغة الموجودة في الخانة (يُستخدم عند فراغ image)</td><td class="ex">ca_img_double_espresso.png</td></tr>
               <tr><td>*_en / *_fr / *_es (اختياري)</td><td>ترجمة أي عمود نصي (مثل item_name_en)</td><td class="ex">Double Espresso</td></tr>
             </tbody>
           </table>
@@ -205,6 +195,7 @@
       <h1 id="shop-name">…</h1>
       <p id="shop-tagline"></p>
     </header>
+
     <main class="container">
       <input type="search" id="search" class="search-box" autocomplete="off" />
       <div id="categories" class="categories" role="tablist"></div>
@@ -227,6 +218,7 @@
           <h2 id="sheet-title"></h2>
           <button type="button" class="close-btn" id="close-cart-btn"></button>
         </div>
+
         <div id="cart-items" class="cart-items"></div>
 
         <div class="fulfillment-wrap">
@@ -254,6 +246,7 @@
           <span id="sheet-total-label"></span>
           <span id="sheet-total-val" dir="ltr"></span>
         </div>
+
         <div class="wa-actions">
           <button type="button" class="wa-btn" id="send-wa-btn"></button>
           <button type="button" class="copy-btn" id="copy-order-btn"></button>
@@ -291,10 +284,8 @@
             el("p", "stats", `${s.items.length} صنف · ${s.categories} أقسام · ${s.id}`)
           );
           const actions = el("div", "actions");
-          const open = el("a", "btn small primary", "فتح المنيو");
-          open.href = "?id=" + encodeURIComponent(s.id);
-          const qr = el("a", "btn small ghost", "رمز QR");
-          qr.href = "qr.html?id=" + encodeURIComponent(s.id);
+          const open = el("a", "btn small primary", "فتح المنيو"); open.href = "?id=" + encodeURIComponent(s.id);
+          const qr = el("a", "btn small ghost", "رمز QR"); qr.href = "qr.html?id=" + encodeURIComponent(s.id);
           actions.append(open, qr);
           card.appendChild(actions);
           box.appendChild(card);
@@ -312,87 +303,23 @@
       en: { label: "English", dir: "ltr" },
       es: { label: "Español", dir: "ltr" },
     };
+
     const UI = {
       ar: {
-        search:"ابحث عن صنف أو مشروب...", all:"الكل", loading:"جاري تحميل المنيو...",
-        notFound:"المتجر غير موجود", error:"تعذّر تحميل المنيو", retry:"إعادة المحاولة",
-        out:"غير متوفر حالياً", empty:"لا توجد نتائج", offline:"يتم عرض نسخة محفوظة",
-        back:"→ كل المطاعم", add:"أضف للطلب", cartTitle:"سلة الطلب", close:"إغلاق",
-        total:"المجموع", noteLabel:"ملاحظات التحضير (اختياري)",
-        notePlaceholder:"مثال: بدون سكر، قليل الحار...",
-        tableLabel:"رقم الطاولة (اختياري)", tablePlaceholder:"مثال: طاولة 5 أو رقم 12...",
-        ratingLabel:"تقييمك للخدمة أو التجربة (اختياري)",
-        sendWa:"إرسال الطلب عبر واتساب", copyOrder:"نسخ الطلب", copied:"تم النسخ ✓",
-        clearCart:"تفريغ السلة", viewOrder:"عرض الطلب",
-        fulfillmentLabel:"مكان الاستلام", dineIn:"داخل المطعم", takeaway:"محمول", delivery:"توصيل",
-        addressPlaceholder:"عنوان التوصيل (الحي، الشارع، رقم المنزل)...",
-        waFulfillment:"مكان الاستلام", waAddress:"العنوان", waTable:"الطاولة", waRating:"التقييم",
-        itemsCount:(n)=>`${n} ${n===1?"صنف":"أصناف"} في الطلب`,
-        waIntro:"مرحباً، أود طلب ما يلي من", waNote:"ملاحظة", waTotal:"المجموع",
-        waNoPhone:"ملاحظة: لم يتم تحديد رقم واتساب للمتجر، سيتم فتح واتساب لاختيار المستلم.",
-        waWithPhone:"سيتم فتح واتساب وإرسال تفاصيل الطلب مباشرة إلى المتجر."
+        search:"ابحث عن صنف أو مشروب...", all:"الكل", loading:"جاري تحميل المنيو...", notFound:"المتجر غير موجود", error:"تعذّر تحميل المنيو", retry:"إعادة المحاولة", out:"غير متوفر حالياً", empty:"لا توجد نتائج", offline:"يتم عرض نسخة محفوظة", back:"→ كل المطاعم", add:"أضف للطلب", cartTitle:"سلة الطلب", close:"إغلاق", total:"المجموع", noteLabel:"ملاحظات التحضير (اختياري)", notePlaceholder:"مثال: بدون سكر، قليل الحار...", tableLabel:"رقم الطاولة (اختياري)", tablePlaceholder:"مثال: طاولة 5 أو رقم 12...", ratingLabel:"تقييمك للخدمة أو التجربة (اختياري)", sendWa:"إرسال الطلب عبر واتساب", copyOrder:"نسخ الطلب", copied:"تم النسخ ✓", clearCart:"تفريغ السلة", viewOrder:"عرض الطلب", fulfillmentLabel:"مكان الاستلام", dineIn:"داخل المطعم", takeaway:"محمول", delivery:"توصيل", addressPlaceholder:"عنوان التوصيل (الحي، الشارع، رقم المنزل)...", waFulfillment:"مكان الاستلام", waAddress:"العنوان", waTable:"الطاولة", waRating:"التقييم", itemsCount:(n)=>`${n} ${n===1?"صنف":"أصناف"} في الطلب`, waIntro:"مرحباً، أود طلب ما يلي من", waNote:"ملاحظة", waTotal:"المجموع", waNoPhone:"ملاحظة: لم يتم تحديد رقم واتساب للمتجر، سيتم فتح واتساب لاختيار المستلم.", waWithPhone:"سيتم فتح واتساب وإرسال تفاصيل الطلب مباشرة إلى المتجر."
       },
       fr: {
-        search:"Rechercher un plat ou une boisson...", all:"Tout", loading:"Chargement du menu...",
-        notFound:"Établissement introuvable", error:"Impossible de charger le menu", retry:"Réessayer",
-        out:"Indisponible", empty:"Aucun résultat", offline:"Version enregistrée affichée",
-        back:"← Tous les lieux", add:"+ Ajouter", cartTitle:"Votre commande", close:"Fermer",
-        total:"Total", noteLabel:"Remarques de préparation (optionnel)",
-        notePlaceholder:"Ex. : sans sucre, peu épicé...",
-        tableLabel:"Numéro de table (optionnel)", tablePlaceholder:"Ex. : Table 5 ou n° 12...",
-        ratingLabel:"Votre note sur le service (optionnel)",
-        sendWa:"Commander sur WhatsApp", copyOrder:"Copier", copied:"Copié ✓",
-        clearCart:"Vider le panier", viewOrder:"Voir la commande",
-        fulfillmentLabel:"Lieu de commande", dineIn:"Sur place", takeaway:"À emporter", delivery:"Livraison",
-        addressPlaceholder:"Adresse de livraison (quartier, rue, n°)...",
-        waFulfillment:"lieu de retrait", waAddress:"Adresse", waTable:"Table", waRating:"Note",
-        itemsCount:(n)=>`${n} ${n===1?"article":"articles"}`,
-        waIntro:"Bonjour, je souhaite commander chez", waNote:"Note", waTotal:"Total",
-        waNoPhone:"Note : aucun numéro WhatsApp défini, WhatsApp ouvrira la liste des contacts.",
-        waWithPhone:"WhatsApp s'ouvrira avec votre commande prête à être envoyée."
+        search:"Rechercher un plat ou une boisson...", all:"Tout", loading:"Chargement du menu...", notFound:"Établissement introuvable", error:"Impossible de charger le menu", retry:"Réessayer", out:"Indisponible", empty:"Aucun résultat", offline:"Version enregistrée affichée", back:"← Tous les lieux", add:"+ Ajouter", cartTitle:"Votre commande", close:"Fermer", total:"Total", noteLabel:"Remarques de préparation (optionnel)", notePlaceholder:"Ex. : sans sucre, peu épicé...", tableLabel:"Numéro de table (optionnel)", tablePlaceholder:"Ex. : Table 5 ou n° 12...", ratingLabel:"Votre note sur le service (optionnel)", sendWa:"Commander sur WhatsApp", copyOrder:"Copier", copied:"Copié ✓", clearCart:"Vider le panier", viewOrder:"Voir la commande", fulfillmentLabel:"Lieu de commande", dineIn:"Sur place", takeaway:"À emporter", delivery:"Livraison", addressPlaceholder:"Adresse de livraison (quartier, rue, n°)...", waFulfillment:"lieu de retrait", waAddress:"Adresse", waTable:"Table", waRating:"Note", itemsCount:(n)=>`${n} ${n===1?"article":"articles"}`, waIntro:"Bonjour, je souhaite commander chez", waNote:"Note", waTotal:"Total", waNoPhone:"Note : aucun numéro WhatsApp défini, WhatsApp ouvrira la liste des contacts.", waWithPhone:"WhatsApp s'ouvrira avec votre commande prête à être envoyée."
       },
       en: {
-        search:"Search for an item or drink...", all:"All", loading:"Loading menu...",
-        notFound:"Venue not found", error:"Could not load the menu", retry:"Retry",
-        out:"Currently unavailable", empty:"No results", offline:"Showing saved version",
-        back:"← All venues", add:"+ Add", cartTitle:"Your order", close:"Close",
-        total:"Total", noteLabel:"Preparation notes (optional)",
-        notePlaceholder:"e.g. no sugar, mild spice...",
-        tableLabel:"Table number (optional)", tablePlaceholder:"e.g. Table 5 or #12...",
-        ratingLabel:"Rate your experience (optional)",
-        sendWa:"Order on WhatsApp", copyOrder:"Copy", copied:"Copied ✓",
-        clearCart:"Clear cart", viewOrder:"View order",
-        fulfillmentLabel:"Pickup location", dineIn:"Dine-in", takeaway:"Takeaway", delivery:"Delivery",
-        addressPlaceholder:"Delivery address (area, street, building)...",
-        waFulfillment:"Pickup location", waAddress:"Address", waTable:"Table", waRating:"Rating",
-        itemsCount:(n)=>`${n} ${n===1?"item":"items"}`,
-        waIntro:"Hello, I would like to order from", waNote:"Note", waTotal:"Total",
-        waNoPhone:"Note: no WhatsApp number configured; WhatsApp will open contact selection.",
-        waWithPhone:"WhatsApp will open with your order details ready to send."
+        search:"Search for an item or drink...", all:"All", loading:"Loading menu...", notFound:"Venue not found", error:"Could not load the menu", retry:"Retry", out:"Currently unavailable", empty:"No results", offline:"Showing saved version", back:"← All venues", add:"+ Add", cartTitle:"Your order", close:"Close", total:"Total", noteLabel:"Preparation notes (optional)", notePlaceholder:"e.g. no sugar, mild spice...", tableLabel:"Table number (optional)", tablePlaceholder:"e.g. Table 5 or #12...", ratingLabel:"Rate your experience (optional)", sendWa:"Order on WhatsApp", copyOrder:"Copy", copied:"Copied ✓", clearCart:"Clear cart", viewOrder:"View order", fulfillmentLabel:"Pickup location", dineIn:"Dine-in", takeaway:"Takeaway", delivery:"Delivery", addressPlaceholder:"Delivery address (area, street, building)...", waFulfillment:"Pickup location", waAddress:"Address", waTable:"Table", waRating:"Rating", itemsCount:(n)=>`${n} ${n===1?"item":"items"}`, waIntro:"Hello, I would like to order from", waNote:"Note", waTotal:"Total", waNoPhone:"Note: no WhatsApp number configured; WhatsApp will open contact selection.", waWithPhone:"WhatsApp will open with your order details ready to send."
       },
       es: {
-        search:"Buscar un plato o bebida...", all:"Todo", loading:"Cargando el menú...",
-        notFound:"Local no encontrado", error:"No se pudo cargar el menú", retry:"Reintentar",
-        out:"No disponible", empty:"Sin resultados", offline:"Mostrando versión guardada",
-        back:"← Todos los locales", add:"+ Añadir", cartTitle:"Tu pedido", close:"Cerrar",
-        total:"Total", noteLabel:"Notas de preparación (opcional)",
-        notePlaceholder:"Ej.: sin azúcar, poco picante...",
-        tableLabel:"Número de mesa (opcional)", tablePlaceholder:"Ej.: Mesa 5 o n.º 12...",
-        ratingLabel:"Valora tu experiencia (opcional)",
-        sendWa:"Pedir por WhatsApp", copyOrder:"Copiar", copied:"Copiado ✓",
-        clearCart:"Vaciar carrito", viewOrder:"Ver pedido",
-        fulfillmentLabel:"Lugar de recogida", dineIn:"En local", takeaway:"Para llevar", delivery:"A domicilio",
-        addressPlaceholder:"Dirección de entrega (barrio, calle, número)...",
-        waFulfillment:"Lugar de recogida", waAddress:"Dirección", waTable:"Mesa", waRating:"Valoración",
-        itemsCount:(n)=>`${n} ${n===1?"artículo":"artículos"}`,
-        waIntro:"Hola, me gustaría pedir en", waNote:"Nota", waTotal:"Total",
-        waNoPhone:"Nota: no hay número de WhatsApp configurado; se abrirá WhatsApp para elegir contacto.",
-        waWithPhone:"Se abrirá WhatsApp con tu pedido listo para enviar."
+        search:"Buscar un plato o bebida...", all:"Todo", loading:"Cargando el menú...", notFound:"Local no encontrado", error:"No se pudo cargar el menú", retry:"Reintentar", out:"No disponible", empty:"Sin resultados", offline:"Mostrando versión guardada", back:"← Todos los locales", add:"+ Añadir", cartTitle:"Tu pedido", close:"Cerrar", total:"Total", noteLabel:"Notas de preparación (opcional)", notePlaceholder:"Ej.: sin azúcar, poco picante...", tableLabel:"Número de mesa (opcional)", tablePlaceholder:"Ej.: Mesa 5 o n.º 12...", ratingLabel:"Valora tu experiencia (opcional)", sendWa:"Pedir por WhatsApp", copyOrder:"Copiar", copied:"Copiado ✓", clearCart:"Vaciar carrito", viewOrder:"Ver pedido", fulfillmentLabel:"Lugar de recogida", dineIn:"En local", takeaway:"Para llevar", delivery:"A domicilio", addressPlaceholder:"Dirección de entrega (barrio, calle, número)...", waFulfillment:"Lugar de recogida", waAddress:"Dirección", waTable:"Mesa", waRating:"Valoración", itemsCount:(n)=>`${n} ${n===1?"artículo":"artículos"}`, waIntro:"Hola, me gustaría pedir en", waNote:"Nota", waTotal:"Total", waNoPhone:"Nota: no hay número de WhatsApp configurado; se abrirá WhatsApp para elegir contacto.", waWithPhone:"Se abrirá WhatsApp con tu pedido listo para enviar."
       },
     };
 
     const RATING_CHOICES = ["5 ★", "4 ★", "3 ★", "2 ★", "1 ★"];
-
     let lang = pickInitialLang();
     let items = [], shopMeta = {}, activeCategory = "__all__", searchQuery = "", usingCache = false, cacheInfo = {};
     let fulfillmentType = "dine_in"; // "dine_in" | "takeaway" | "delivery"
@@ -402,9 +329,13 @@
 
     function pickInitialLang() {
       const c = [params.get("lang"), safeGet("menu_lang"), ...(navigator.languages || [navigator.language])];
-      for (const x of c) { const code = (x || "").slice(0, 2).toLowerCase(); if (LANGS[code]) return code; }
+      for (const x of c) {
+        const code = (x || "").slice(0, 2).toLowerCase();
+        if (LANGS[code]) return code;
+      }
       return "ar";
     }
+
     const tr = (obj, f) => (obj[`${f}_${lang}`] || obj[f] || "").trim();
 
     function renderRatingUI() {
@@ -415,10 +346,7 @@
         const b = el("button", "rating-btn", r);
         b.type = "button";
         b.setAttribute("aria-pressed", String(selectedRating === r));
-        b.onclick = () => {
-          selectedRating = selectedRating === r ? "" : r;
-          renderRatingUI();
-        };
+        b.onclick = () => { selectedRating = selectedRating === r ? "" : r; renderRatingUI(); };
         box.appendChild(b);
       }
     }
@@ -428,7 +356,6 @@
       $("delivery-address").placeholder = t("addressPlaceholder");
       $("delivery-address").hidden = fulfillmentType !== "delivery";
       $("table-wrap-box").hidden = fulfillmentType === "delivery";
-
       const box = $("fulfillment-opts");
       box.replaceChildren();
       const opts = [
@@ -440,10 +367,7 @@
         const b = el("button", "fulfillment-btn", o.label);
         b.type = "button";
         b.setAttribute("aria-pressed", String(fulfillmentType === o.id));
-        b.onclick = () => {
-          fulfillmentType = o.id;
-          renderFulfillmentUI();
-        };
+        b.onclick = () => { fulfillmentType = o.id; renderFulfillmentUI(); };
         box.appendChild(b);
       }
     }
@@ -467,19 +391,25 @@
       $("clear-cart-btn").textContent = t("clearCart");
       renderFulfillmentUI();
       renderRatingUI();
-
       const phone = cleanWhatsAppPhone(shopMeta.whatsapp);
       $("wa-hint").textContent = phone ? t("waWithPhone") : t("waNoPhone");
-
       const box = $("lang-switch");
       box.replaceChildren();
       for (const [code, info] of Object.entries(LANGS)) {
         const b = el("button", "lang-btn", info.label);
-        b.type = "button"; b.lang = code;
+        b.type = "button";
+        b.lang = code;
         b.setAttribute("aria-pressed", String(code === lang));
         b.onclick = () => {
-          lang = code; safeSet("menu_lang", code); applyLang();
-          if (items.length) { applyShopTexts(); renderCategories(); renderItems(); renderCartUI(); }
+          lang = code;
+          safeSet("menu_lang", code);
+          applyLang();
+          if (items.length) {
+            applyShopTexts();
+            renderCategories();
+            renderItems();
+            renderCartUI();
+          }
         };
         box.appendChild(b);
       }
@@ -507,7 +437,8 @@
       const d = el("div", "state", text);
       if (withRetry) {
         const b = el("button", "retry-btn", t("retry"));
-        b.type = "button"; b.onclick = initMenu;
+        b.type = "button";
+        b.onclick = initMenu;
         d.append(document.createElement("br"), b);
       }
       $("menu-list").appendChild(d);
@@ -519,19 +450,31 @@
       showSkeleton();
       try {
         const res = await loadRecords();
-        usingCache = res.fromCache; cacheInfo = res;
+        usingCache = res.fromCache;
+        cacheInfo = res;
         const shopRows = res.records.filter(r => (r.client_id || "").trim() === clientId);
-        if (!shopRows.length) { $("shop-name").textContent = t("notFound"); showMessage(t("notFound")); return; }
+        if (!shopRows.length) {
+          $("shop-name").textContent = t("notFound");
+          showMessage(t("notFound"));
+          return;
+        }
         shopMeta = mergeShopMeta(shopRows);
         items = shopRows
           .filter(r => isNonEmptyValue(r.item_name))
           .map((r, idx) => ({ ...r, _key: buildItemKey(r, idx) }));
-        if (!items.length) { $("shop-name").textContent = t("notFound"); showMessage(t("notFound")); return; }
+        if (!items.length) {
+          $("shop-name").textContent = t("notFound");
+          showMessage(t("notFound"));
+          return;
+        }
         if (validColor(shopMeta.accent_color)) {
           document.documentElement.style.setProperty("--accent", shopMeta.accent_color);
           document.querySelector('meta[name="theme-color"]').content = shopMeta.accent_color;
         }
-        applyShopTexts(); renderCategories(); renderItems(); renderCartUI();
+        applyShopTexts();
+        renderCategories();
+        renderItems();
+        renderCartUI();
       } catch (err) {
         console.error(err);
         $("shop-name").textContent = t("error");
@@ -547,7 +490,8 @@
       if (activeCategory !== "__all__" && !cats.has(activeCategory)) activeCategory = "__all__";
       const make = (key, label) => {
         const b = el("button", "cat-btn" + (key === activeCategory ? " active" : ""), label);
-        b.type = "button"; b.setAttribute("role", "tab");
+        b.type = "button";
+        b.setAttribute("role", "tab");
         b.setAttribute("aria-selected", String(key === activeCategory));
         b.onclick = () => { activeCategory = key; renderCategories(); renderItems(); };
         box.appendChild(b);
@@ -603,43 +547,33 @@
         `${t("waIntro")} *${shopName}*:`,
         `${t("waFulfillment")}: ${getFulfillmentLabel()}`
       ];
-
       const tableNum = $("table-number").value.trim();
       if (fulfillmentType !== "delivery" && tableNum) {
         lines.push(`*${t("waTable")}:* ${tableNum}`);
       }
-
       const addr = $("delivery-address").value.trim();
       if (fulfillmentType === "delivery" && addr) {
         lines.push(`*${t("waAddress")}:* ${addr}`);
       }
-
       lines.push("");
-
       for (const { item, qty } of cart.values()) {
         const name = tr(item, "item_name") || item.item_name || "صنف";
         const unit = parsePriceNumber(item.price);
-        const linePrice = unit !== null
-          ? ` — ${formatNumber(unit * qty)}${currency ? " " + currency : ""}`
-          : (item.price ? ` — ${formatPrice(item.price)}` : "");
+        const linePrice = unit !== null ? ` — ${formatNumber(unit * qty)}${currency ? " " + currency : ""}` : (item.price ? ` — ${formatPrice(item.price)}` : "");
         lines.push(`• ${qty} × ${name}${linePrice}`);
       }
-
       const { total, hasNumericPrice } = getCartSummary();
       if (hasNumericPrice) {
         lines.push("");
         lines.push(`*${t("waTotal")}:* ${formatNumber(total)}${currency ? " " + currency : ""}`);
       }
-
       const note = $("order-note").value.trim();
       if (note) {
         lines.push(`*${t("waNote")}:* ${note}`);
       }
-
       if (selectedRating) {
         lines.push(`*${t("waRating")}:* ${selectedRating}`);
       }
-
       return lines.join("\n");
     }
 
@@ -653,12 +587,9 @@
       }
       bar.hidden = false;
       $("cart-count-label").textContent = t("itemsCount")(count);
-      const formattedTotal = hasNumericPrice
-        ? `${formatNumber(total)} ${tr(shopMeta, "currency") || shopMeta.currency || ""}`.trim()
-        : "";
+      const formattedTotal = hasNumericPrice ? `${formatNumber(total)} ${tr(shopMeta, "currency") || shopMeta.currency || ""}`.trim() : "";
       $("cart-total-label").textContent = formattedTotal ? `${t("total")}: ${formattedTotal}` : "";
       $("sheet-total-val").textContent = formattedTotal || "—";
-
       const list = $("cart-items");
       list.replaceChildren();
       for (const { key, item, qty } of cart.values()) {
@@ -695,12 +626,18 @@
           .map(([, v]) => v).join(" "));
         return hay.includes(q);
       });
-      if (!filtered.length) { list.appendChild(el("div", "state", t("empty"))); return; }
+      if (!filtered.length) {
+        list.appendChild(el("div", "state", t("empty")));
+        return;
+      }
       if (usingCache) {
         const when = cacheInfo.savedAt ? " · " + new Date(cacheInfo.savedAt).toLocaleString(lang === "ar" ? "ar-MA-u-nu-latn" : lang, { dateStyle: "short", timeStyle: "short" }) : "";
         const n = el("div", "state", t("offline") + when + (cacheInfo.reason ? " (" + cacheInfo.reason + ")" : ""));
         n.style.cssText = "padding:0 0 4px;font-size:.8rem";
-        const rb = el("button", "retry-btn", "↻"); rb.type = "button"; rb.style.marginInlineStart = "8px"; rb.onclick = initMenu;
+        const rb = el("button", "retry-btn", "↻");
+        rb.type = "button";
+        rb.style.marginInlineStart = "8px";
+        rb.onclick = initMenu;
         n.appendChild(rb);
         list.appendChild(n);
       }
@@ -709,23 +646,35 @@
         const a = (it.available || "").trim().toUpperCase();
         const available = a !== "FALSE" && a !== "0";
         const card = el("article", "item-card" + (available ? "" : " unavailable"));
-        const imgSrcs = itemImageSrcs(it);
+
+        /* يقرأ من image أولاً، وإذا كانت خاوية يقرأ من dish_photo_file بالصيغة الموجودة فيها */
+        const primaryImg = String(it.image || "").trim();
+        const fallbackDishImg = String(it.dish_photo_file || "").trim();
+        const imgSrcs = typeof itemImageSrcs === "function"
+          ? [...new Set([...imageCandidates(primaryImg), ...imageCandidates(fallbackDishImg)])]
+          : [primaryImg || fallbackDishImg].filter(Boolean);
+
         if (imgSrcs.length) {
           const img = el("img", "item-img");
-          img.src = imgSrcs[0]; img.alt = tr(it, "item_name") || it.item_name || "";
-          img.loading = "lazy"; img.referrerPolicy = "no-referrer";
-          let k = 0; img.onerror = () => { if (++k < imgSrcs.length) img.src = imgSrcs[k]; else img.remove(); };
+          img.src = imgSrcs[0];
+          img.alt = tr(it, "item_name") || it.item_name || "";
+          img.loading = "lazy";
+          img.referrerPolicy = "no-referrer";
+          let k = 0;
+          img.onerror = () => {
+            if (++k < imgSrcs.length) img.src = imgSrcs[k];
+            else img.remove();
+          };
           card.appendChild(img);
         }
+
         const info = el("div", "item-info");
         info.append(el("h3", "", tr(it, "item_name") || it.item_name || ""), el("p", "", tr(it, "description") || it.description || ""));
         if (!available) info.appendChild(el("span", "badge-out", t("out")));
-
         const side = el("div", "item-side");
         const price = el("div", "item-price", formatPrice(it.price));
         price.dir = "ltr";
         side.appendChild(price);
-
         if (available) {
           const inCart = cart.get(it._key)?.qty || 0;
           if (inCart === 0) {
@@ -746,22 +695,15 @@
             side.appendChild(qBox);
           }
         }
-
         card.append(info, side);
         frag.appendChild(card);
       }
       list.appendChild(frag);
     }
 
-    $("open-cart-btn").addEventListener("click", () => {
-      if (cart.size) $("cart-backdrop").hidden = false;
-    });
-    $("close-cart-btn").addEventListener("click", () => {
-      $("cart-backdrop").hidden = true;
-    });
-    $("cart-backdrop").addEventListener("click", (e) => {
-      if (e.target === $("cart-backdrop")) $("cart-backdrop").hidden = true;
-    });
+    $("open-cart-btn").addEventListener("click", () => { if (cart.size) $("cart-backdrop").hidden = false; });
+    $("close-cart-btn").addEventListener("click", () => { $("cart-backdrop").hidden = true; });
+    $("cart-backdrop").addEventListener("click", (e) => { if (e.target === $("cart-backdrop")) $("cart-backdrop").hidden = true; });
     $("clear-cart-btn").addEventListener("click", () => {
       cart.clear();
       $("table-number").value = "";
