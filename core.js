@@ -263,7 +263,7 @@ function buildItemKey(item, idx = 0) {
 const ORDERS_WEBHOOK_URL = "https://script.google.com/macros/s/AKfycbwJt8U_gtJBDtPslI7J-qfhtFdvlNJ49ZNrDebPFYigRYxuND5t7KN9p6jb1ggV29Qq/exec";
 
 function logOrderToSheet(orderPayload) {
-  if (!ORDERS_WEBHOOK_URL || ORDERS_WEBHOOK_URL.includes("https://script.google.com/macros/s/AKfycbwJt8U_gtJBDtPslI7J-qfhtFdvlNJ49ZNrDebPFYigRYxuND5t7KN9p6jb1ggV29Qq/exec")) return;
+  if (!ORDERS_WEBHOOK_URL || ORDERS_WEBHOOK_URL.includes("ضع_رابط_التطبيق_هنا")) return;
   try {
     fetch(ORDERS_WEBHOOK_URL, {
       method: "POST",
