@@ -577,6 +577,32 @@
       return lines.join("\n");
     }
 
+    function buildOrderPayload() {
+      const shopName = tr(shopMeta, "shop_name") || shopMeta.shop_name || clientId || "";
+      const currency = tr(shopMeta, "currency") || shopMeta.currency || "";
+      const tableOrAddress = fulfillmentType === "delivery"
+        ? $("delivery-address").value.trim()
+        : $("table-number").value.trim();
+
+      const itemsSummary = [...cart.values()]
+        .map(({ item, qty }) => `${qty}x ${tr(item, "item_name") || item.item_name || ""}`)
+        .join(", ");
+
+      const { total, hasNumericPrice } = getCartSummary();
+
+      return {
+        client_id: clientId,
+        shop_name: shopName,
+        fulfillment: fulfillmentType,
+        table_or_address: tableOrAddress,
+        items_summary: itemsSummary,
+        total_amount: hasNumericPrice ? Number(total.toFixed(2)) : 0,
+        currency: currency,
+        rating: selectedRating || "",
+        notes: $("order-note").value.trim(),
+      };
+    }
+
     function renderCartUI() {
       const { count, total, hasNumericPrice } = getCartSummary();
       const bar = $("cart-bar");
@@ -718,6 +744,9 @@
     });
     $("send-wa-btn").addEventListener("click", () => {
       if (!cart.size) return;
+      if (typeof logOrderToSheet === "function") {
+        logOrderToSheet(buildOrderPayload());
+      }
       const text = encodeURIComponent(buildOrderText());
       const phone = cleanWhatsAppPhone(shopMeta.whatsapp);
       const url = phone ? `https://wa.me/${phone}?text=${text}` : `https://wa.me/?text=${text}`;
