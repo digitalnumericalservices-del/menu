@@ -259,3 +259,21 @@ function cleanWhatsAppPhone(raw) {
 function buildItemKey(item, idx = 0) {
   return `${item.category || ""}||${item.item_name || ""}||${item.price || ""}||${idx}`;
 }
+/* رابط Google Apps Script لتسجيل الطلبات المؤكدة في ورقة orders */
+const ORDERS_WEBHOOK_URL = "https://script.google.com/macros/s/ضع_رابط_التطبيق_هنا/exec";
+
+function logOrderToSheet(orderPayload) {
+  if (!ORDERS_WEBHOOK_URL || ORDERS_WEBHOOK_URL.includes("ضع_رابط_التطبيق_هنا")) return;
+  try {
+    fetch(ORDERS_WEBHOOK_URL, {
+      method: "POST",
+      mode: "no-cors",
+      keepalive: true,
+      headers: { "Content-Type": "text/plain;charset=utf-8" },
+      body: JSON.stringify(orderPayload),
+    }).catch(() => {});
+  } catch (err) {
+    console.warn("[menu] تعذّر إرسال الطلب إلى Google Sheet:", err);
+  }
+}
+
